@@ -1,0 +1,278 @@
+ html {
+  height:100%;
+}
+
+body {
+  margin:0;
+}
+
+.bg {
+  animation:slide 4s ease-in-out infinite alternate;
+  background-image: linear-gradient(-60deg, #EEFCA9 50%, #F7F7EE 50%);
+  bottom:0;
+  left:-50%;
+  opacity:.5;
+  position:fixed;
+  right:-50%;
+  top:0;
+  z-index:-1;
+}
+
+.bg2 {
+  animation-direction:alternate-reverse;
+  animation-duration:4s;
+}
+
+.bg3 {
+  animation-duration:5s;
+}
+.content {
+  background-color:rgba(255,255,255,.8);
+  border-radius:.25em;
+  box-shadow:0 0 .25em rgba(0,0,0,.25);
+  box-sizing:border-box;
+  left:50%;
+  padding:10vmin;
+  position:fixed;
+  text-align:center;
+  top:50%;
+  transform:translate(-50%, -50%);
+}
+
+h1 {
+  font-family:monospace;
+}
+
+@keyframes slide {
+  0% {
+    transform:translateX(-25%);
+  }
+  100% {
+    transform:translateX(25%);
+  }
+}
+ .play {
+    width: 40px;
+    height: 40px;
+    background-image: url(iconPlay1.png);
+    background-size: contain;
+    margin-left: 50px;
+    margin-bottom: 30px;
+    border: none;
+    border: 3px solid #AEE6E6;
+    border-radius: 40%;
+ }
+
+ .pause {
+    background-image: url(pause.png);
+ }
+
+ .heading {
+    display: flex;
+    justify-content: center;   
+ }
+
+ .header {
+    font-size: 60px;
+    font-family: 'Dancing Script', cursive;
+    background: linear-gradient(to Left, #3330E4, #09c8d2);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+ }
+
+ .openStyle {
+    font-size: 60px;
+    border: none;
+    background: linear-gradient(to Left, #3330E4, #09c8d2);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-family: 'Dancing Script', cursive;
+ }
+
+ .container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 70px;
+    flex-wrap: wrap;    
+ }
+
+ .time8 {
+    background-image: url(clock1.jpg); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(251, 248, 249, 0.83);
+    height: 100px;
+    width: 100px;
+    border: 3px solid #AEE6E6;
+    border-radius: 50%;
+    margin: 5px;
+ }
+
+ .block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .size {
+    font-size: 15px;
+    font-family: 'Dancing Script', cursive;
+ }
+
+ .days, .hours, .minutes, .seconds {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    margin-top: 25px;
+ }
+
+ .container2 {
+    display: flex;
+ }
+
+ .item {
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Dancing Script', cursive;
+    flex: 1;
+    margin: 5px;
+    position: relative;
+    border: 3px solid white;
+ }
+
+    .one {
+    background-image: url(table&chairs.jpg);
+    }
+    
+    .two {
+    background-image: url(sofa2.jpg);
+    }
+    
+    .three {
+    background-image: url(sofaLeather.jpg);
+    }
+    
+    .four {
+    background-image: url(table\ with\ 6\ chairs.jpg);
+    }
+    
+    .five {
+    background-image: url(bed6.jpg);
+    }
+    
+    .six {
+    background-image: url(swing.jpg);
+    }
+    
+    .furniture {
+        position: absolute;
+        top: 15px;
+        left: 40px;
+        background-color: #fff;
+        opacity: 0;
+    }
+
+    .par {
+        position: absolute;
+        top: 100px;
+        left: 40px;
+        background-color: #fff;
+        opacity: 0;
+    }
+
+    .price {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        background-color: #fff;
+        opacity: 0;
+    }
+
+    .selected {
+        flex:4;
+    }
+
+    .selected h4 {
+        font-size: 40px;
+        transition: all 1s ease-in;
+        opacity: 1;
+    }
+
+    .selected .par {
+        font-size: 20px;
+        transition: all 1s ease-in;
+        opacity: 1;
+    }
+
+    .selected .price {
+        font-size: 35px;
+        transition: all 1s ease-in;
+        opacity: 1;
+    }
+
+    label {
+        font-family: 'Dancing Script', cursive;
+        font-size: 30px;
+    }
+
+    .text-input {
+        background-color: #fafad4;
+        padding: 12px 20px;
+        border: none;
+        margin: 1px;
+    }
+
+    .btn {
+        background-color: #AEE6E6;
+        font-family: 'Dancing Script', cursive;
+        font-size: 30px;
+        flex: 1;
+        border: 3px solid white;
+    }
+
+    .btn:hover {
+        background-color: #5d84fb;
+    }
+        
+        
+
+@media all and (max-width: 800px) {
+
+    .container2 {
+        flex-direction: column;
+        height: 100vh;
+        }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .time8 {
+        height: 70px;
+        width: 70px;
+    }
+
+    .days, .hours, .minutes, .seconds {
+        font-size: 30px;
+        margin-top: 15px;
+    }
+
+    .openStyle {
+        font-size: 40px;
+    }
+
+    .selected .price {
+        font-size: 30px;
+    }
+}
+
+@media all and (max-width: 500px) {
+    .header {
+        font-size: 40px;
+        
+    }
+
+    .openStyle {
+        font-size: 30px;
+    } 
+}

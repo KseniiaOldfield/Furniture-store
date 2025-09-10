@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Furniture</title>
+     <link rel="icon" href="favicon-furniture.jpg">
+      <link rel = "icon" href="data:,">
+      <link rel="stylesheet" href="style.css">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+   </head>
+   <body>
+     <div class="bg"></div>
+     <div class="bg bg2"></div>
+     <div class="bg bg3"></div>
+     <div class="bg bg4"></div>
+      <audio id="myAudio" src="music.mp3" loop = "loop" autoplay = "allowed"></audio>
+      <div class="heading">
+         <h1 class="header">We are finally open!</h1>
+      </div>
+      <button id="myButton" class="play"></button>
+      <br>
+      <div class="container">
+         <div class="time8">
+            <div class="block">
+               <h4 class="days"></h4>
+               <h3 class="size">DAYS</h3>
+            </div>
+         </div>
+         <div class="time8">
+            <div class="block">
+               <h4 class="hours"></h4>
+               <h3 class="size">HOURS</h3>
+            </div>
+         </div>
+         <div class="time8">
+            <div class="block">
+               <h4 class="minutes"></h4>
+               <h3 class="size">MINUTES</h3>
+            </div>
+         </div>
+         <div class="time8">
+            <div class="block">
+               <h4 class="seconds"></h4>
+               <h3 class="size">SECONDS</h3>
+            </div>
+         </div>
+      </div>
+      <br>
+      <div class="container2">
+         <div class="item one">
+            <h4 class="furniture">Berta</h4>
+            <p class="par">Table and four chairs, made of oak</p>
+            <p class="price">2500$</p>
+         </div>
+         <div class="item two">
+            <h4 class="furniture">Faomey</h4>
+            <p class="par">Sectional sofa</p>
+            <p class="price">2000$</p>
+         </div>
+         <div class="item three">
+            <h4 class="furniture">Belgrava</h4>
+            <p class="par">Sectional sofa with storage</p>
+            <p class="price">3800$</p>
+         </div>
+         <div class="item four">
+            <h4 class="furniture">Family</h4>
+            <p class="par">Table and six chairs, made of oak</p>
+            <p class="price">3000$</p>
+         </div>
+         <div class="item five">
+            <h4 class="furniture">Bluesky</h4>
+            <p class="par">Unique design with curved legs</p>
+            <p class="price">3000$</p>
+         </div>
+         <div class="item six">
+            <h4 class="furniture">Royal swing-bed</h4>
+            <p class="par">Upholstered bed, outdoor furniture</p>
+            <p class="price">3000$</p>
+         </div>
+      </div>
+      <div class="heading">
+         <h3 class="header"> Send us a message!</h3>
+      </div>
+      <form
+         action="https://formspree.io/f/xbjwerwa"
+         method="POST">
+         <div class="heading">
+            <label>
+            Your email:
+            <input type="email" class="text-input" name="email" placeholder="Your email..." required="">
+            </label>
+         </div>
+         <div class="heading">
+            <label>
+            Your message:
+            <textarea name="message" class="text-input" placeholder="Type your message..." required=""></textarea>
+            </label>
+         </div>
+         <br>
+         <div class="heading">
+            <button class="btn" type="submit">Send</button>
+         </div>
+      </form>
+     <h5>All materials are used from open sources of information https://www.google.com/search and are presented here for exclusive purposes.</h5>
+      <script src="script.js"></script>
+   </body>
+</html>
